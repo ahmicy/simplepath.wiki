@@ -1,4 +1,4 @@
-# SimplePath API
+<br>
 
 #### Constructor:
 |*`Path`* SimplePath.new(*`Model model`*, *`[Optional] Dictionary agentParamters`*)|

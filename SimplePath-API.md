@@ -1,5 +1,3 @@
-![Version: 1.01](https://img.shields.io/badge/Version-1.01-blue?style=for-the-badge)
-
 #### Constructor:
 |*`Path`* SimplePath.new(*`Model model`*, *`[Optional] Dictionary agentParamters`*)|
 |:-|
